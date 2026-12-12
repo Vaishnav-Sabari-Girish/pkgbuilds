@@ -25,3 +25,5 @@ This repository contains all the `PKGBUILDS` I maintain for the AUR
 15. [Tmail pre-built binary](https://aur.archlinux.org/packages/tmail-bin)
 16. [GTW (Wikipedia in terminal)](https://aur.archlinux.org/packages/gtw)
 17. [GTW pre-built binary](https://aur.archlinux.org/packages/gtw-bin)
+18. [Advent of Code TUI](https://aur.archlinux.org/packages/aoc-tui)
+19. [Advent of Code TUI pre-built binary](https://aur.archlinux.org/packages/aoc-tui-bin)

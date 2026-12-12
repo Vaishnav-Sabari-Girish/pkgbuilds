@@ -49,3 +49,9 @@
 [submodule "gtw-bin"]
 	path = gtw-bin
 	url = https://aur.archlinux.org/gtw-bin.git
+[submodule "aoc-tui"]
+	path = aoc-tui
+	url = ssh://aur@aur.archlinux.org/aoc-tui.git
+[submodule "aoc-tui-bin"]
+	path = aoc-tui-bin
+	url = ssh://aur@aur.archlinux.org/aoc-tui-bin.git
