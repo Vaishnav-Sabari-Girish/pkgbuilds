@@ -2,3 +2,4 @@
 localins = "makepkg -si"
 shaupd = "updpkgsums"
 srcinfo = "makepkg --printsrcinfo > .SRCINFO"
+clean = 'rm -rf src pkg; for f in *.pkg.tar.zst *.src.tar.gz; do [[ -e $f ]] && rm -f -- "$f"; done; true'
