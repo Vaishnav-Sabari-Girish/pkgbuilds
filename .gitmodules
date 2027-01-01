@@ -55,3 +55,6 @@
 [submodule "aoc-tui-bin"]
 	path = aoc-tui-bin
 	url = ssh://aur@aur.archlinux.org/aoc-tui-bin.git
+[submodule "fsel"]
+	path = fsel
+	url = ssh://aur@aur.archlinux.org/fsel.git
